@@ -1,0 +1,5 @@
+name: image_to_3d_character
+title: 图生 3D 人物进网页场景
+description: 把人物形象图生成 3D 模型、减面绑骨骼套动作并换进 Three.js 网页场景，含选型、贴图全白与坐姿穿模两大坑的避法。
+category: Media
+include_in_prompt: true
